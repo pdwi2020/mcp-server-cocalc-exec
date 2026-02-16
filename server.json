@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pdwi2020/mcp-server-cocalc-exec",
+  "description": "Execute Python code on CoCalc cloud projects from any MCP client",
+  "repository": {
+    "url": "https://github.com/pdwi2020/mcp-server-cocalc-exec",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "mcp-server-cocalc-exec",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "COCALC_API_KEY",
+          "description": "CoCalc API key used for REST authentication",
+          "required": true
+        },
+        {
+          "name": "COCALC_PROJECT_ID",
+          "description": "Optional CoCalc project id to reuse instead of auto-creating",
+          "required": false
+        }
+      ]
+    }
+  ]
+}
